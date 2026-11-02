@@ -1,0 +1,6 @@
+Mean: 9.366666666666667
+Median: 9.0
+Standard deviation: 4.059587037320452
+Minimum: 4.0
+Maximum: 14.666666666666666
+Mean age: 19.1
